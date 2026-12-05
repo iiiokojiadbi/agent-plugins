@@ -13,7 +13,7 @@
         "source": "git-subdir",
         "url": "https://github.com/iiiokojiadbi/shift.git",
         "path": "adapters/claude-code",
-        "ref": "shift--v0.41.1"
+        "ref": "shift--v0.42.0"
       }
     },
     {
