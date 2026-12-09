@@ -1,0 +1,9 @@
+{
+  "name": "shift",
+  "plugins": [
+    {
+      "name": "shift",
+      "source": { "source": "npm", "package": "@iiiokojiadbi/shift" }
+    }
+  ]
+}

@@ -10,10 +10,8 @@
       "author": { "name": "iiiokojiadbi" },
       "homepage": "https://github.com/iiiokojiadbi/shift",
       "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/iiiokojiadbi/shift.git",
-        "path": "adapters/claude-code",
-        "ref": "shift--v0.42.3"
+        "source": "npm",
+        "package": "@iiiokojiadbi/shift"
       }
     },
     {
