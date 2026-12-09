@@ -1,16 +1,16 @@
-# claude-plugins
+# agent-plugins
 
 This repository lists plugins for Claude Code and hosts the Codex catalog for Shift. Both catalogs fetch Shift from the npm package `@iiiokojiadbi/shift`.
 
 ```
-claude plugin marketplace add iiiokojiadbi/claude-plugins
+claude plugin marketplace add iiiokojiadbi/agent-plugins
 claude plugin install <plugin>@iiiokojiadbi
 ```
 
 Install Shift in Codex:
 
 ```sh
-codex plugin marketplace add iiiokojiadbi/claude-plugins
+codex plugin marketplace add iiiokojiadbi/agent-plugins
 codex plugin add shift@shift
 ```
 
