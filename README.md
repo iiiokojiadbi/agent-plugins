@@ -1,9 +1,9 @@
-# claude-plugins
+# agent-plugins
 
 A Claude Code plugin marketplace. Each plugin lives in its own repository; this one only lists them.
 
 ```
-claude plugin marketplace add iiiokojiadbi/claude-plugins
+claude plugin marketplace add iiiokojiadbi/agent-plugins
 claude plugin install <plugin>@iiiokojiadbi
 ```
 
